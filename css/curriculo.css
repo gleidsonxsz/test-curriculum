@@ -1,0 +1,134 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    margin: 0;
+    background-color: #eef1f7;
+    color: #1f2937;
+    line-height: 1.5;
+}
+
+.telacheia {
+    width: min(1000px, 92%);
+    min-height: 100vh;
+    margin: 32px auto;
+    display: flex;
+    justify-content: center;
+    background-color: #ffffff;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.16);
+}
+
+.lado-esquerdo {
+    width: 33%;
+    background-color: #0000cd;
+    color: #ffffff;
+}
+
+.nome {
+    margin: 0;
+    padding: 24px 20px 8px;
+    font-size: 22px;
+    line-height: 1.25;
+}
+
+.subtitulo1 {
+    padding: 0 20px 18px;
+    font-size: 15px;
+    color: #dbeafe;
+}
+
+.identificacao,
+.contato {
+    background-color: #000080;
+    padding: 15px;
+    font-size: 17px;
+}
+
+.info-id,
+.conteudo-contato {
+    padding: 15px;
+    font-size: 14px;
+    overflow-wrap: break-word;
+}
+
+.imagem {
+    display: flex;
+    justify-content: center;
+    padding: 14px 10px 22px;
+}
+
+.imagem img {
+    width: 150px;
+    max-width: 70%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    border: 4px solid #ffffff;
+}
+
+.lado-direito {
+    width: 67%;
+    padding-bottom: 20px;
+}
+
+.vitae {
+    text-align: center;
+    padding: 24px 20px 18px;
+    font-size: 40px;
+    line-height: 1.15;
+    color: #111827;
+}
+
+.descricao,
+.conteudo-formacao,
+.conteudo-projetos,
+.conteudo-habilidades {
+    padding-inline: 24px;
+    margin-top: 8px;
+    margin-bottom: 16px;
+}
+
+.link-lattes {
+    text-align: end;
+    color: rgba(75, 85, 99, 0.86);
+    margin: 0 24px 16px;
+    overflow-wrap: break-word;
+}
+
+.formacao,
+.projetos,
+.habilidades {
+    font-size: 17px;
+    background-color: rgb(193, 200, 223);
+    padding: 10px 24px;
+    line-height: 20px;
+    color: #111827;
+}
+
+li {
+    margin-bottom: 6px;
+}
+
+@media (max-width: 760px) {
+    .telacheia {
+        width: 100%;
+        min-height: auto;
+        margin: 0;
+        flex-direction: column;
+        box-shadow: none;
+    }
+
+    .lado-esquerdo,
+    .lado-direito {
+        width: 100%;
+    }
+
+    .vitae {
+        font-size: 32px;
+    }
+
+    .link-lattes {
+        text-align: left;
+    }
+}
